@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binary Conversion Fun</title>
+    <!-- Made with love by Anna Villarreal -->
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Electrolize&display=swap" rel="stylesheet">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <h1>B1T-0-RAMA</h1>
+    <div class="center">
+        Convert between number systems & convert your name to binary and see the voltage representation!
+    </div>
+    <hr>
+    <h2>Number System Convertabober</h2>
+    <div class="section">
+        <div class="calculation">
+            <label for="binary">Binary:</label>
+            <input id="binary" type="text" oninput="convertBinary(this.value)"
+                placeholder="Type a series of 1's and 0's">
+            <div id="binary-steps"></div>
+        </div>
+        <div class="calculation">
+            <label for="decimal">Decimal:</label>
+            <input id="decimal" type="text" oninput="convertDecimal(this.value)">
+            <div id="decimal-steps"></div>
+        </div>
+        <div class="calculation">
+            <label for="hexadecimal">Hexadecimal:</label>
+            <input id="hexadecimal" type="text" oninput="convertHexadecimal(this.value)">
+            <div id="hexadecimal-steps"></div>
+        </div>
+        <div class="calculation">
+            <label for="octal">Octal:</label>
+            <input id="octal" type="text" oninput="convertOctal(this.value)">
+            <div id="octal-steps"></div>
+        </div>
+    </div>
+    <div class="section">
+        <div>
+            <label for="name">Enter your name:</label>
+            <input id="name" type="text">
+            <button onclick="convertNameToBinary()">Show cool stuff</button>
+        </div>
+        <div class="calculation">
+            <div id="name-binary"></div>
+            <button id="copy-button" onclick="copyBinary()">Copy</button>
+        </div>
+    </div>
+    <h2>Discover Your Personal Voltage</h2>
+    <div class="section">
+        <div id="name-voltage"></div>
+        <p>Since each character in your name is represented by a binary value, we can calculate the voltage
+            representation!
+            Voltage here is the voltage per bit, assuming each '1' bit represents 3.3V and each '0' bit represents 0V.
+            We add up the total voltage for all bits in your name and divide by the total number of bits to get the
+            average voltage per bit.
+        </p>
+    </div>
+    <div id="binary-chart" class="section"></div>
+</body>
+<footer>
+    <div class="center">
+        <p>Created by Anna Villarreal - 2025</p>
+    </div>
+</footer>
+</html>
